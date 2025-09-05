@@ -1,0 +1,17 @@
+@"
+# Terraform
+.terraform/
+**/.terraform/*
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+terraform.tfvars
+# Python
+__pycache__/
+.venv/
+.env
+# Zips & artifacts
+*.zip
+"@ | Out-File -Encoding utf8 .gitignore
